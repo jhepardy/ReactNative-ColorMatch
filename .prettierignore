@@ -1,0 +1,5 @@
+.expo
+assets/branding
+docs/release
+node_modules
+package-lock.json

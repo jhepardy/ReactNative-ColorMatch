@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Color Match",
+    "slug": "color-match",
+    "version": "1.0.0",
+    "icon": "./assets/branding/icon.png",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/branding/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F7F5F1"
+    },
+    "ios": {
+      "icon": "./assets/branding/icon.png",
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/branding/adaptive-icon-foreground.png",
+        "backgroundColor": "#F7F5F1"
+      },
+      "package": "com.anonymous.colormatch"
+    },
+    "plugins": [],
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  }
+}
